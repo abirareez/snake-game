@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "/Sankegame.html"
+      "destination": "/Snake_game.html"
     }
   ]
 }
